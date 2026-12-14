@@ -1,8 +1,9 @@
 ## Strukturen definieren und instanziieren
 
-Strukturen (structs) ähneln Tupeln, die im Abschnitt [„Der Tupel-Typ“][tuples]
-besprochen wurden. Wie bei Tupeln können die Teile einer Struktur verschiedene
-Typen haben. Anders als bei Tupeln benennst du jedes Teil, so dass klar ist, was
+Strukturen (structs) ähneln den im Abschnitt [„Der Tupel-Typ“][tuples]
+besprochenen Tupeln darin, dass beide mehrere zusammenhängende Werte enthalten.
+Wie bei Tupeln können die Teile einer Struktur verschiedene Typen haben. Anders
+als bei Tupeln benennst du jedes Teil, so dass klar ist, was
 die Werte bedeuten. Durch diese Namen sind Strukturen flexibler als Tupel: Du
 musst dich nicht auf die Reihenfolge der Daten verlassen, um die Werte einer
 Instanz zu spezifizieren oder auf sie zuzugreifen.
@@ -32,7 +33,7 @@ struct User {
 Um eine Struktur zu verwenden, nachdem wir sie definiert haben, erstellen wir
 eine _Instanz_ dieser Struktur, indem wir für jedes Feld einen konkreten Wert
 angeben. Wir erzeugen eine Instanz, indem wir den Namen der Struktur angeben
-und dann in geschweiften Klammern die _Schlüssel: Wert_-Paare angeben, wobei
+und dann in geschweiften Klammern die _`Schlüssel: Wert`_-Paare angeben, wobei
 die Schlüssel die Namen der Felder und die Werte die Daten sind, die wir in
 diesen Feldern speichern wollen. Wir müssen die Felder nicht in der gleichen
 Reihenfolge angeben, in der wir sie in der Struktur deklariert haben. Anders
@@ -176,8 +177,8 @@ fn build_user(email: String, username: String) -> User {
 ```
 
 <span class="caption">Listing 5-5: Funktion `build_user` mit Kurznotation der
-Feld-Initialisierung, weil die Parameternamen `email` und `username` identisch
-mit den Strukturfeldern sind</span>
+Feld-Initialisierung, weil die Parameter `email` und `username` dieselben Namen
+wie die Strukturfelder haben</span>
 
 Hier erzeugen wir eine neue Instanz der Struktur `User`, die ein Feld namens
 `email` hat. Wir wollen den Wert des Feldes `email` auf den Wert des Parameters
@@ -329,10 +330,11 @@ würden zum Beispiel `let Point(x, y, z) = origin;` schreiben, um die Werte in
 ### Einheitstyp-ähnliche Strukturen definieren
 
 Du kannst auch Strukturen definieren, die gar keine Felder haben! Diese werden
-_Einheitstyp_ (unit-like structs) genannt, weil sie sich ähnlich zum leeren
-Tupel `()` verhalten, das wir im Abschnitt [„Der Tupel-Typ“][tuples] erwähnt
-haben. Einheitstypen können in Situationen nützlich sein, in denen du ein Trait
-zu einem Typ implementieren musst, du aber keine Daten hast, die im Typ
+_einheitstypähnliche Strukturen_ (unit-like structs) genannt, weil sie sich
+ähnlich wie der Einheitstyp `()` verhalten, den wir im Abschnitt [„Der
+Tupel-Typ“][tuples] erwähnt haben. Einheitstypähnliche Strukturen können in
+Situationen nützlich sein, in denen du ein Trait zu einem Typ implementieren
+musst, du aber keine Daten hast, die im Typ
 gespeichert werden sollen. Wir werden Traits in Kapitel 10 besprechen. Hier ist
 ein Beispiel für die Deklaration und Instanziierung einer Unit-Struktur namens
 `AlwaysEqual`:
@@ -360,8 +362,9 @@ implementiert, einschließlich unit-artiker Strukturen.
 
 ### Eigentümerschaft von Strukturdaten
 
-In der Strukturdefinition `User` in Listing 5-1 haben wir den Typ `String`
-anstelle von `&str` verwendet. Dies ist eine bewusste Entscheidung, denn wir
+In der Strukturdefinition `User` in Listing 5-1 haben wir den besitzenden Typ
+`String` anstelle des String-Slice-Typs `&str` verwendet. Dies ist eine bewusste
+Entscheidung, denn wir
 wollen, dass Instanzen dieser Struktur all ihre Daten besitzen und diese Daten
 so lange gültig sind, wie die gesamte Struktur gültig ist.
 
@@ -431,8 +434,8 @@ error: could not compile `structs` (bin "structs") due to 2 previous errors
 
 In Kapitel 10 werden wir klären, wie man diese Fehler behebt und Referenzen in
 Strukturen speichern kann. Aber für den Moment werden wir Fehler wie diese
-vermeiden, indem wir Typen wie `String` anstelle von Referenzen wie `&str`
-verwenden.
+vermeiden, indem wir besitzende Typen wie `String` anstelle von Referenzen wie
+`&str` verwenden.
 
 [copy]: ch04-01-what-is-ownership.html#reine-stack-daten-copy
 [move]: ch04-01-what-is-ownership.html#variablen-und-daten-im-zusammenspiel-mit-move
