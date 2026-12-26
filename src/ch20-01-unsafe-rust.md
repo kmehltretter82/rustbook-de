@@ -243,7 +243,7 @@ möglicherweise nicht im gesamten Funktionsrumpf benötigt werden.
 
 Nur weil eine Funktion unsicheren Code enthält, bedeutet das nicht, dass wir die
 gesamte Funktion als unsicher markieren müssen. Tatsächlich ist das Einpacken
-von unsicheren Code in eine sichere Funktion eine gängige Abstraktion. Als
+von unsicherem Code in eine sichere Funktion eine gängige Abstraktion. Als
 Beispiel betrachten wir die Funktion `split_at_mut` aus der Standardbibliothek,
 die unsicheren Code verwendet. Wir untersuchen, wie wir sie implementieren
 könnten. Diese sichere Methode ist auf veränderbaren Slices definiert: Sie nimmt
@@ -356,7 +356,7 @@ fn split_at_mut(values: &mut [i32], mid: usize) -> (&mut [i32], &mut [i32]) {
 # }
 ```
 
-<span class="caption">Listing 20-6: Verwenden von unsicheren Code bei der
+<span class="caption">Listing 20-6: Verwenden von unsicherem Code bei der
 Implementierung der Funktion `split_at_mut`</span>
 
 Erinnere dich an den Abschnitt [„Der Slice-Typ“][the-slice-type] in Kapitel 4;

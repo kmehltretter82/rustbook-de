@@ -301,7 +301,7 @@ ersparen.
 
 Außerdem können wir die Funktion `hello_macro` noch nicht mit einer
 Standardimplementierung versehen, die den Namen des Typs ausgibt, auf dem das
-Trait implementiert ist: Rust hat keine Reflektionsfähigkeiten, sodass es den
+Trait implementiert ist: Rust hat keine Reflexionsfähigkeiten, sodass es den
 Namen des Typs zur Laufzeit nicht nachschlagen kann. Wir benötigen ein Makro, um
 zur Kompilierzeit Code zu generieren.
 
@@ -452,7 +452,7 @@ abbricht, weil `proc_macro_derive`-Funktionen einen `TokenStream` zurückgeben
 müssen, kein `Result`, um mit der prozeduralen Makro-API konform zu sein. Wir
 haben dieses Beispiel vereinfacht, indem wir `unwrap` verwendet haben; in
 Produktionscode solltest du spezifischere Fehlermeldungen darüber angeben, was
-schief gelaufen ist, indem du `panic!` oder `expect` verwendest.
+schiefgelaufen ist, indem du `panic!` oder `expect` verwendest.
 
 Da wir nun den Code haben, um den annotierten Rust-Code aus einem `TokenStream`
 in eine `DeriveInput`-Instanz zu verwandeln, lass uns den Code generieren, der

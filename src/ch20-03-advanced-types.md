@@ -373,7 +373,7 @@ machen die Typen `s1` und `s2` zu einem String Slice (`&str`) anstatt zu einem
 Kapitel 4 gesagt haben, dass die Slice-Datenstruktur die Startposition und die
 Länge des Slices speichert. Obwohl also `&T` ein einzelner Wert ist, der die
 Speicheradresse des Ortes speichert, an dem sich `T` befindet, hat ein String
-Slice _zwei_ Werte: Die Adresse von `str` und seine Länge. Als solches können
+Slice _zwei_ Werte: die Adresse von `str` und seine Länge. Als solches können
 wir die Größe eines String-Slice-Wertes zur Kompilierzeit kennen: Er ist doppelt
 so lang wie ein `usize`. Das heißt, wir wissen immer die Größe eines String
 Slices, egal wie lang der String ist, auf den er sich bezieht. Im Allgemeinen
@@ -431,7 +431,7 @@ Beachte auch, dass wir den Typ des Parameters `t` von `T` auf `&T` geändert
 haben. Da der Typ möglicherweise nicht `Sized` ist, müssen wir ihn hinter einer
 Art Zeiger verwenden. In diesem Fall haben wir eine Referenz gewählt.
 
-Als nächstes werden wir über Funktionen und Closures sprechen!
+Als Nächstes werden wir über Funktionen und Closures sprechen!
 
 [encapsulation]: ch18-01-what-is-oo.html#kapselung-die-implementierungsdetails-verbirgt
 [match-operator]: ch06-02-match.html

@@ -250,7 +250,7 @@ Dieser Code lässt sich sehr gut kompilieren. Weitere Informationen über
 Trait-Objekte findest du im Abschnitt [„Verwendung von Trait-Objekten zur
 Abstraktion über gemeinsames Verhalten“][trait-objects] in Kapitel 18.
 
-Als nächstes wollen wir uns Makros ansehen!
+Als Nächstes wollen wir uns Makros ansehen!
 
 [advanced-traits]: ch20-02-advanced-traits.html
 [future-types]: ch17-05-traits-for-async.md#der-typ-pin-und-das-trait-unpin
