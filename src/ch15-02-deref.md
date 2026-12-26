@@ -38,7 +38,7 @@ fn main() {
 }
 ```
 
-<span class="caption">Listing 15-6: Einen Dereferenzierungsoperator verwenden
+<span class="caption">Listing 15-6: Einen Dereferenzierungsoperator verwenden,
 um einer Referenz auf einen `i32`-Wert zu folgen </span>
 
 Die Variable `x` enthält den `i32`-Wert `5`. Wir weisen `y` eine Referenz auf
@@ -442,7 +442,7 @@ veränderbare Referenz hat, muss diese veränderbare Referenz aufgrund der
 Borrowing-Regeln die einzige Referenz auf diese Daten sein (anderenfalls würde
 das Programm nicht kompilieren). Das Konvertieren einer veränderbaren Referenz
 in eine unveränderbare verstößt niemals gegen die Borrowing-Regeln. Das
-Konvertieren einer unveränderbaren Referenz in eine veränderbare Referenz, würde
+Konvertieren einer unveränderbaren Referenz in eine veränderbare Referenz würde
 erfordern, dass die ursprüngliche unveränderbare Referenz die einzige
 unveränderbare Referenz auf diese Daten ist, aber die Borrowing-Regeln
 garantieren dies nicht. Daher kann Rust nicht davon ausgehen, dass die

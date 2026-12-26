@@ -169,7 +169,7 @@ ein `List`, das schließlich `Nil` ist &ndash; die nicht-rekursive Variante, die
 das Ende der Liste signalisiert.
 
 Wenn wir versuchen, den Programmcode in Listing 15-3 zu kompilieren, erhalten
-wir den Fehler der in Listing 15-4 gezeigt wird.
+wir den Fehler, der in Listing 15-4 gezeigt wird.
 
 <span class="filename">Dateiname: output.txt</span>
 
