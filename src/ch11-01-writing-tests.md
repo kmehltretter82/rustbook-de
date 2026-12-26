@@ -112,7 +112,7 @@ generierten Tests</span>
 Cargo hat den Test kompiliert und ausgeführt. Nach den Zeilen `Compiling`,
 `Finished` und `Running` folgt die Zeile `running 1 test`. Die nächste Zeile
 zeigt den Namen der generierten Testfunktion `tests::it_works` und das Ergebnis
-der Testausführung: `ok`. Als nächstes wird die Gesamtzusammenfassung der
+der Testausführung: `ok`. Als Nächstes wird die Gesamtzusammenfassung der
 Testausführung angegeben. Der Text `test result: ok.` bedeutet, dass alle Tests
 bestanden wurden, und der Teil `1 passed; 0 failed` gibt die Anzahl der Tests
 an, die bestanden oder nicht bestanden wurden.

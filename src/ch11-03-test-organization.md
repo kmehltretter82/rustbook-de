@@ -210,7 +210,7 @@ wir in Listing 11-12 hinzugefügt haben) und dann eine zusammenfassende Zeile
 für die Modultests.
 
 Der Abschnitt zu den Integrationstests beginnt mit der Zeile `Running
-tests/integration_test.rs`. Als nächstes kommt eine Zeile für jede Testfunktion
+tests/integration_test.rs`. Als Nächstes kommt eine Zeile für jede Testfunktion
 in diesem Integrationstest und eine Zusammenfassung für die Ergebnisse des
 Integrationstests, kurz bevor der Abschnitt `Doc-tests adder` beginnt.
 
