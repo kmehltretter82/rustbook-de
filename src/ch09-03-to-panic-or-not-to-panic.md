@@ -124,7 +124,7 @@ gehört, ist ein häufiges Sicherheitsproblem. Funktionen haben oft _Verträge_
 Anforderungen erfüllen. Abzubrechen, wenn der Vertrag verletzt wird, ist
 sinnvoll, weil eine Vertragsverletzung immer auf einen Fehler auf der
 Aufruferseite hinweist und es sich nicht um eine Fehlerart handelt, die der
-aufgerufende Code explizit behandeln sollte. Tatsächlich gibt es keinen
+aufrufende Code explizit behandeln sollte. Tatsächlich gibt es keinen
 vernünftigen Weg, wie sich der aufrufende Code vom Fehler erholen kann; die
 aufrufenden _Programmierer_ müssen den Code reparieren. Verträge zu einer
 Funktion sollten in der API-Dokumentation der Funktion erläutert werden,
@@ -278,7 +278,7 @@ behandeln, die du in Kapitel 14 erstellst. Wenn `value` den Test besteht,
 erstellen wir eine neue `Guess`-Instanz, deren Feld `value` den Parameterwert
 `value` erhält, und geben die Instanz zurück.
 
-Als nächstes implementieren wir eine Methode namens `value`, die `self`
+Als Nächstes implementieren wir eine Methode namens `value`, die `self`
 ausleiht, keine anderen Parameter hat und ein `i32` zurückgibt. Diese
 Methodenart wird manchmal als _Abfragemethode_ (getter) bezeichnet, weil ihr
 Zweck darin besteht, Daten aus ihren Feldern zurückzugeben. Diese öffentliche

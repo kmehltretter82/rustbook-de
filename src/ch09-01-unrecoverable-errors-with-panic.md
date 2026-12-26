@@ -90,7 +90,7 @@ fn main() {
 Endes eines Vektors zuzugreifen, was einen Aufruf von `panic!` auslöst</span>
 
 Hier versuchen wir, auf das 100. Element unseres Vektors zuzugreifen (das bei
-Index 99 liegt, weil die Indexierung bei Null beginnt), der Vektor hat aber nur
+Index 99 liegt, weil die Indexierung bei null beginnt), der Vektor hat aber nur
 drei Elemente. In dieser Situation wird Rust das Programm abbrechen. Das
 Verwenden von `[]` soll ein Element zurückgeben, aber wenn du einen ungültigen
 Index übergibst, gibt es kein Element, das Rust hier korrekterweise zurückgeben

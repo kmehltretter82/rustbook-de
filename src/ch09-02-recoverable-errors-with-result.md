@@ -278,7 +278,7 @@ kannst du, anstatt den Fehler innerhalb dieser Funktion zu behandeln, den
 Fehler an den aufrufenden Code zurückgeben, damit dieser entscheiden kann, was
 zu tun ist. Dies wird als _Weitergeben_ (propagating) des Fehlers bezeichnet
 und gibt dem aufrufenden Code mehr Kontrolle, wo mehr Informationen und Logik
-zur Fehlerbehandlung vorhanden sein könnte, als im Kontext deines Codes zur
+zur Fehlerbehandlung vorhanden sein könnten, als im Kontext deines Codes zur
 Verfügung steht.
 
 Beispielsweise zeigt Listing 9-6 eine Funktion, die einen Benutzernamen aus
@@ -327,7 +327,7 @@ der aufrufende Code einen `Err`-Wert, der eine Instanz von `io::Error` enthält,
 mit weiteren Informationen darüber, was die Probleme waren. Wir wählten
 `io::Error` als Rückgabetyp dieser Funktion, weil dies zufällig der Typ des
 Fehlerwertes ist, der von beiden Operationen zurückgegeben wird, die wir im
-Funktionsrumpf aufrufen und fehlschlagen könnten: Die Funktion `File::open` und
+Funktionsrumpf aufrufen und die fehlschlagen könnten: die Funktion `File::open` und
 die Methode `read_to_string`.
 
 Der Funktionsrumpf beginnt mit dem Aufruf der Funktion `File::open`.
