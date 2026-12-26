@@ -8,7 +8,7 @@ Ein Pfad kann zwei Formen annehmen:
 
 - Ein _absoluter Pfad_ ist der vollständige Pfad ausgehend von einer
   Crate-Wurzel; für Code aus einer externen Crate beginnt der absolute Pfad mit
-  der Crate-Wurzel, und für Code aus der aktuellen Crate beginnt er mit dem
+  dem Crate-Namen, und für Code aus der aktuellen Crate beginnt er mit dem
   Literal `crate`.
 - Ein _relativer Pfad_ startet beim aktuellen Modul und benutzt `self`, `super`
   oder einen Bezeichner im aktuellen Modul.
@@ -137,8 +137,8 @@ Funktion oder Struktur privat machen willst, setze es in ein Modul.
 Objekte in einem übergeordneten Modul können die privaten Objekte in
 untergeordneten Modulen nicht verwenden, aber Objekte in untergeordneten Modulen
 können die Objekte in ihren übergeordneten Modulen verwenden. Der Grund dafür
-ist, dass untergeordnete Module ihre Implementierungsdetails ein- und
-ausblenden, aber die untergeordneten Module können den Gültigkeitsbereich sehen,
+ist, dass untergeordnete Module ihre Implementierungsdetails kapseln und
+verbergen, aber die untergeordneten Module können den Gültigkeitsbereich sehen,
 in dem sie definiert sind. Um mit unserer Metapher fortzufahren, stelle dir die
 Sichtbarkeitsregeln wie das Backoffice eines Restaurants vor: Was dort drinnen
 passiert, ist für Restaurantkunden privat, aber Büroleiter können alles im
@@ -265,10 +265,10 @@ Pfade an.
 
 Auf dem absoluten Pfad beginnen wir mit `crate`, der Wurzel des Modulbaums
 unserer Crate. Dann wird das Modul `front_of_house` in der Crate-Wurzel
-definiert. Während das Modul `front_of_house` nicht öffentlich ist, weil die
-Funktion `eat_at_restaurant` im gleichen Modul wie `front_of_house` definiert
-ist (d.h. `eat_at_restaurant` und `front_of_house` sind Geschwister), können wir
-auf `front_of_house` von `eat_at_restaurant` aus zugreifen. Als nächstes wird
+definiert. Das Modul `front_of_house` ist privat. Da die Funktion
+`eat_at_restaurant` im gleichen Modul wie `front_of_house` definiert ist
+(d.h. `eat_at_restaurant` und `front_of_house` sind Geschwister), können wir
+von `eat_at_restaurant` aus auf `front_of_house` zugreifen. Als nächstes wird
 das Modul `hosting` mit `pub` gekennzeichnet. Wir können auf das übergeordnete
 Modul von `hosting` zugreifen, also können wir auf `hosting` zugreifen.
 Schließlich wird die Funktion `add_to_waitlist` mit `pub` markiert und wir
