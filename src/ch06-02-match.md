@@ -181,7 +181,7 @@ hätte `coin` den Wert `Coin::Quarter(UsState::Alaska)`. Gleichen wir den Wert
 mit jedem der `match`-Zweige ab, passt keiner von ihnen, bis wir
 `Coin::Quarter(state)` erreichen. An diesem Punkt wird `state` an den Wert
 `UsState::Alaska` gebunden. Wir können dann diese Bindung im
-`println!`-Ausdruck verwenden und so den inneren Zustandswert aus der
+`println!`-Ausdruck verwenden und so den enthaltenen `UsState`-Wert aus der
 `Coin`-Aufzählungsvariante für `Quarter` herausholen.
 
 ### Das Muster `Option<T>` `match`

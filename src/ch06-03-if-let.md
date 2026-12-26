@@ -57,8 +57,8 @@ Wir können ein `else` an ein `if let` anhängen. Der Code-Block, der zum `else`
 gehört, ist der gleiche wie der Code-Block, der zum `_`-Zweig im
 `match`-Ausdruck gehören würde. Erinnere dich an die Aufzählung `Coin` in
 Listing 6-4, wo die Variante `Quarter` auch einen `UsState`-Wert enthielt.
-Wenn wir alle Nicht-25-Cent-Münzen zählen wollten, während wir die Eigenschaft
-der 25-Cent-Münzen ausgeben, könnten wir das mit einem `match`-Ausdruck wie
+Wenn wir alle Nicht-25-Cent-Münzen zählen wollten, während wir den jeweiligen
+Bundesstaat ausgeben, könnten wir das mit einem `match`-Ausdruck wie
 diesem tun:
 
 ```rust
@@ -119,7 +119,7 @@ Oder wir könnten einen Ausdruck mit `if let` und `else` wie diesen verwenden:
 Ein gängiges Muster besteht darin, eine Berechnung durchzuführen, wenn ein Wert
 vorhanden ist, und andernfalls einen Standardwert zurückzugeben. Um bei unserem
 Beispiel der Münzen mit einem `UsState`-Wert zu bleiben: Wenn wir etwas
-Lustiges sagen wollten, je nachdem, wie alt der Zustand des Vierteldollars ist,
+Lustiges sagen wollten, je nachdem, wie alt der abgebildete Bundesstaat ist,
 könnten wir eine Methode für `UsState` einführen, um das Alter eines
 Bundesstaates zu prüfen, etwa so:
 
