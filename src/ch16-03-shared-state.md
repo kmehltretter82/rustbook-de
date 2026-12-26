@@ -47,7 +47,7 @@ benutzen möchte. Wenn er das Mikrofon erhält, kann er so lange sprechen, wie e
 möchte, und das Mikrofon dann dem nächsten Diskussionsteilnehmer übergeben, der
 um das Wort bittet. Wenn ein Diskussionsteilnehmer vergisst, das Mikrofon
 abzugeben, wenn er damit fertig ist, kann kein anderer mehr sprechen. Wenn die
-Verwaltung des gemeinsam genutzten Mikrofons schief geht, funktioniert das
+Verwaltung des gemeinsam genutzten Mikrofons schiefgeht, funktioniert das
 Podium nicht wie geplant!
 
 Das Management von Mutexen kann unglaublich schwierig sein, weshalb so viele
@@ -279,7 +279,7 @@ error: could not compile `shared-state` (bin "shared-state") due to 1 previous e
 
 Toll, diese Fehlermeldung ist sehr wortreich! Hier ist der wichtige Teil, auf
 den wir uns konzentrieren müssen: `` `Rc<Mutex<i32>>` cannot be sent between
-threads safely`` Der Compiler teilt uns auch den Grund dafür mit: Das Trait
+threads safely``. Der Compiler teilt uns auch den Grund dafür mit: Das Trait
 (trait) `Send` ist für `Rc<Mutex<i32>>` nicht implementiert. Wir werden im
 nächsten Abschnitt über das Trait `Send` sprechen: Es ist eines der Traits, das
 sicherstellt, dass die Typen, die wir mit Threads verwenden, für die Verwendung

@@ -90,7 +90,7 @@ sich wahrscheinlich abwechseln, aber das ist nicht garantiert: Es hängt davon
 ab, wie dein Betriebssystem die Threads organisiert (schedule). In diesem Lauf
 hat der Haupt-Thread zuerst etwas ausgegeben, obwohl sich die Ausgabeanweisung
 des erzeugten Threads weiter oben im Code befindet. Und obwohl wir dem erzeugten
-Thread gesagt haben, er solle solange etwas ausgeben, bis `i` den Wert `9` hat,
+Thread gesagt haben, er solle so lange etwas ausgeben, bis `i` den Wert `9` hat,
 kam er nur bis `5`, als sich der Haupt-Thread beendet hat.
 
 Wenn du diesen Code ausführst und nur Ausgaben aus dem Haupt-Thread siehst oder
