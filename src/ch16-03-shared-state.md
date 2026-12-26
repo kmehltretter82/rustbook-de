@@ -173,7 +173,7 @@ wollen wir herausfinden, warum!
 $ cargo run
    Compiling shared-state v0.1.0 (file:///projects/shared-state)
 error[E0382]: borrow of moved value: `counter`
-  --> src/main.rs:21:29
+  --> src/main.rs:21:31
    |
 5  |     let counter = Mutex::new(0);
    |         ------- move occurs because `counter` has type `Mutex<i32>`, which does not implement the `Copy` trait
@@ -183,8 +183,8 @@ error[E0382]: borrow of moved value: `counter`
 9  |         let handle = thread::spawn(move || {
    |                                    ------- value moved into closure here, in previous iteration of loop
 ...
-21 |     println!("Result: {}", *counter.lock().unwrap());
-   |                             ^^^^^^^ value borrowed here after move
+21 |     println!("Ergebnis: {}", *counter.lock().unwrap());
+   |                               ^^^^^^^ value borrowed here after move
    |
 help: consider moving the expression out of the loop so it is only moved once
    |
