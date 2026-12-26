@@ -268,7 +268,7 @@ unserer Crate. Dann wird das Modul `front_of_house` in der Crate-Wurzel
 definiert. Während das Modul `front_of_house` nicht öffentlich ist, weil die
 Funktion `eat_at_restaurant` im gleichen Modul wie `front_of_house` definiert
 ist (d.h. `eat_at_restaurant` und `front_of_house` sind Geschwister), können wir
-auf `front_of_house` von `eat_at_restaurant` aus zugreifen. Als nächstes wird
+auf `front_of_house` von `eat_at_restaurant` aus zugreifen. Als Nächstes wird
 das Modul `hosting` mit `pub` gekennzeichnet. Wir können auf das übergeordnete
 Modul von `hosting` zugreifen, also können wir auf `hosting` zugreifen.
 Schließlich wird die Funktion `add_to_waitlist` mit `pub` markiert und wir
@@ -307,7 +307,7 @@ Guidelines][api-guidelines].
 > mit dem Namen des Pakets beginnen. Die binäre Crate wird zu einem Benutzer
 > der Bibliotheks-Crate, so wie eine vollständig externe Crate die
 > Bibliotheks-Crate verwenden würde: Sie kann nur die öffentliche API
-> verwenden. Dies hilft dir, eine gute API zu entwerfen; Du bist nicht nur der
+> verwenden. Dies hilft dir, eine gute API zu entwerfen; du bist nicht nur der
 > Autor, sondern auch ein Kunde!
 >
 > In [Kapitel 12][ch12] werden wir diese organisatorische Praxis anhand eines
@@ -461,7 +461,7 @@ standardmäßig der allgemeinen Regel, dass alles privat ist, es sei denn, es
 wird mit `pub` annotiert.
 
 Es gibt noch eine weitere Situation mit `pub`, die wir noch nicht behandelt
-haben, und das ist unser letztes Modulsystem-Feature: Das Schlüsselwort `use`.
+haben, und das ist unser letztes Modulsystem-Feature: das Schlüsselwort `use`.
 Zuerst werden wir `use` an sich behandeln, und dann zeigen wir, wie man `pub`
 und `use` kombiniert.
 

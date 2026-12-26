@@ -33,7 +33,7 @@ pub fn eat_at_restaurant() {
 <span class="caption">Listing 7-21: Deklarieren des Moduls `front_of_house`,
 dessen Rumpf sich in _src/front_of_house.rs_ befinden wird</span>
 
-Als nächstes fügst du den Code in den geschweiften Klammern in eine neue Datei
+Als Nächstes fügst du den Code in den geschweiften Klammern in eine neue Datei
 namens _src/front_of_house.rs_ ein, wie in Listing 7-22 zu sehen ist. Der
 Compiler weiß, dass er in dieser Datei suchen muss, weil er auf die
 Moduldeklaration in der Crate-Wurzel mit dem Namen `front_of_house` gestoßen

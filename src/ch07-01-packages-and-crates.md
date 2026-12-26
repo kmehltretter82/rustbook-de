@@ -11,7 +11,7 @@ haben), betrachtet der Compiler diese Datei als eine Crate. Crates können Modul
 enthalten, und die Module können in anderen Dateien definiert sein, die mit der
 Crate kompiliert werden, wie wir in den nächsten Abschnitten sehen werden.
 
-Es gibt zwei Arten von Crates: Binäre Crates und Bibliotheks-Crates. _Binäre
+Es gibt zwei Arten von Crates: binäre Crates und Bibliotheks-Crates. _Binäre
 Crates_ (binary crates) sind Programme, die du zu einer ausführbaren Datei
 kompilieren und starten kannst, z.B. ein Befehlszeilenprogramm oder einen
 Server. Diese müssen eine Funktion namens `main` haben, die definiert, was
