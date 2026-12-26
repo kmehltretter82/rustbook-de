@@ -2,7 +2,7 @@
 
 Jede Programmiersprache verfügt über Werkzeuge, mit denen die Duplizierung von
 Konzepten (duplication of concepts) effektiv gehandhabt werden kann. In Rust
-ist ein solches Werkzeug der _generische Datentyp_ (generics): Abstrakte
+ist ein solches Werkzeug der _generische Datentyp_ (generics): abstrakte
 Stellvertreter für konkrete Typen oder andere Eigenschaften. Wir können das
 Verhalten generischer Datentypen oder ihre Beziehung zu anderen generischen
 Datentypen ausdrücken, ohne zu wissen, was an ihrer Stelle beim Kompilieren und

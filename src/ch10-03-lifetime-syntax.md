@@ -394,7 +394,7 @@ gültig ist. Führe diesen Code aus und du wirst sehen, dass der Borrow Checker
 diesen Code akzeptiert; er kompiliert und gibt `Der längere String ist langer
 String ist lang` aus.
 
-Versuchen wir als nächstes ein Beispiel, das zeigt, dass die Lebensdauer der
+Versuchen wir als Nächstes ein Beispiel, das zeigt, dass die Lebensdauer der
 Referenz in `result` die kürzere Lebensdauer der beiden Argumente sein muss. 
 Wir verschieben die Deklaration der Variable `result` oberhalb des inneren
 Gültigkeitsbereichs, lassen aber die Zuweisung des Wertes an die Variable
@@ -766,7 +766,7 @@ durch, konnte aber immer noch nicht alle Lebensdauern der Referenzen in der
 Signatur ermitteln.
 
 Da die dritte Regel eigentlich nur für Methodensignaturen gilt, werden wir uns
-als nächstes die Lebensdauern in diesem Zusammenhang ansehen, um zu sehen,
+als Nächstes die Lebensdauern in diesem Zusammenhang ansehen, um zu sehen,
 warum die dritte Regel bedeutet, dass wir die Lebensdauer in Methodensignaturen
 nicht sehr oft annotieren müssen.
 
