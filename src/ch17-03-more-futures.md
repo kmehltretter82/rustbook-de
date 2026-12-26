@@ -119,7 +119,7 @@ abgeben können. Das heißt, wir brauchen etwas, auf das wir warten können!
 Wir können diese Art der Übergabe bereits in Listing 17-15 sehen: Wenn wir
 `trpl::sleep` am Ende des Futures `a` entfernen, würde es fertig werden, ohne
 dass das Future `b` _überhaupt_ läuft. Versuchen wir, die Funktion `trpl::sleep`
-als Ausgangspunkt zu verwenden, um den Fortschritt der Operation zu behindern,
+als Ausgangspunkt zu verwenden, damit beide Vorgänge abwechselnd vorankommen,
 wie in Listing 17-16 gezeigt.
 
 <span class="filename">Dateiname: src/main.rs</span>
@@ -150,7 +150,7 @@ wie in Listing 17-16 gezeigt.
             trpl::sleep(one_ms).await;
             slow("b", 15);
             trpl::sleep(one_ms).await;
-            slow("b", 35);
+            slow("b", 350);
             trpl::sleep(one_ms).await;
             println!("'b' beendet.");
         };
@@ -165,8 +165,8 @@ wie in Listing 17-16 gezeigt.
 # }
 ```
 
-<span class="caption">Listing 17-16: Verwenden von `sleep`, um Vorgänge zu
-unterbrechen</span>
+<span class="caption">Listing 17-16: Verwenden von `sleep`, damit die Vorgänge
+abwechselnd vorankommen</span>
 
 Wir haben Aufrufe von `trpl::sleep` mit await-Punkten zwischen den Aufrufen von
 `slow` eingefügt. Nun wechseln die beiden Futures ihre Arbeit ab:
@@ -221,7 +221,7 @@ durch `trpl::yield_now`.
             trpl::yield_now().await;
             slow("b", 15);
             trpl::yield_now().await;
-            slow("b", 35);
+            slow("b", 350);
             trpl::yield_now().await;
             println!("'b' beendet.");
         };
@@ -230,14 +230,14 @@ durch `trpl::yield_now`.
 #     });
 # }
 #
-# # fn slow(name: &str, ms: u64) {
+# fn slow(name: &str, ms: u64) {
 #     thread::sleep(Duration::from_millis(ms));
 #     println!("'{name}' ist für {ms} ms gelaufen");
 # }
 ```
 
-<span class="caption">Listing 17-17: Verwenden von `yield_now`, um Vorgänge
-anzuhalten</span>
+<span class="caption">Listing 17-17: Verwenden von `yield_now`, damit die
+Vorgänge abwechselnd vorankommen</span>
 
 Dieser Code ist sowohl klarer als auch wesentlich schneller als `sleep`, weil
 Zeitgeber wie `sleep` oft Grenzen haben, wie granular sie sein können. Die
@@ -285,11 +285,11 @@ langsamen Future.
 # fn main() {
 #     trpl::block_on(async {
         let slow = async {
-            trpl::sleep(Duration::from_millis(100)).await;
+            trpl::sleep(Duration::from_secs(5)).await;
             "Bin fertig!"
         };
 
-        match timeout(slow, Duration::from_millis(10)).await {
+        match timeout(slow, Duration::from_secs(2)).await {
             Ok(message) => println!("Erfolgreich mit '{message}'"),
             Err(duration) => {
                 println!("Fehlgeschlagen nach {} Sekunden", duration.as_secs())
@@ -330,7 +330,7 @@ Listing 17-19 zeigt diese Deklaration.
 #             "Bin fertig"
 #         };
 #
-#         match timeout(slow, Duration::from_millis(10)).await {
+#         match timeout(slow, Duration::from_secs(2)).await {
 #             Ok(message) => println!("Erfolgreich mit '{message}'"),
 #             Err(duration) => {
 #                 println!("Fehlgeschlagen nach {} Sekunden", duration.as_secs())

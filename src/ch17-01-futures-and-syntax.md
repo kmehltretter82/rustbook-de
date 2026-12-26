@@ -117,7 +117,7 @@ Methode `text` auf und warten erneut mit dem Schlüsselwort `await`. Diese
 beiden Schritte sind asynchron. Bei der Funktion `get` müssen wir darauf
 warten, dass der Server den ersten Teil seiner Antwort sendet, der den
 HTTP-Header, Cookies und so weiter enthält. Dieser Teil der Antwort kann
-getrennt vom Hauptteil der Anfrage übermittelt werden. Vor allem, wenn der
+getrennt vom Hauptteil der Antwort übermittelt werden. Vor allem, wenn der
 Textteil sehr umfangreich ist, kann es einige Zeit dauern, bis er vollständig
 angekommen ist. Da wir auf das Eintreffen der _gesamten_ Antwort warten müssen,
 wird die Methode `text` ebenfalls als asynchron deklariert.

@@ -487,7 +487,7 @@ zu `async move`.
 #
 #         let rx_fut = async {
 #             while let Some(value) = rx.recv().await {
-#                 eprintln!("Erhalten: '{value}'");
+#                 println!("Erhalten: '{value}'");
 #             }
 #         };
 #
@@ -554,7 +554,7 @@ senden wollen, wie in Listing 17-13 gezeigt.
             }
         };
 
-        trpl::join3(tx1_fut, tx_fut, rx_fut).await;
+        trpl::join!(tx1_fut, tx_fut, rx_fut);
 #     });
 # }
 ```

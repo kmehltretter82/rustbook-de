@@ -55,8 +55,8 @@ beendet hat und der Wert `T` verfügbar ist.
 > Hinweis: Es kommt selten vor, dass man `poll` direkt aufrufen muss, aber wenn
 > doch, sollte man bedenken, dass man bei den meisten Futures `poll` nicht erneut
 > aufrufen darf, nachdem das Future `Ready` zurückgegeben hat. Viele Futures
-> werden das Programm abbrechen, wenn sie erneut abgefragt werden, obwohl sie
-> bereit sind! Futures, bei denen eine erneute Abfrage sicher ist, werden dies in
+> lösen eine Panic aus, wenn sie erneut abgefragt werden, nachdem sie
+> `Ready` zurückgegeben haben! Futures, bei denen eine erneute Abfrage sicher ist, werden dies in
 > ihrer Dokumentation explizit erwähnen. Dies ist ähnlich zum Verhalten von
 > `Iterator::next`!
 
@@ -113,7 +113,7 @@ der Kanal geschlossen wird. Mit unserem tieferen Verständnis des Traits `Future
 und insbesondere von `Future::poll` können wir sehen, wie das funktioniert. Die
 Laufzeitumgebung weiß, dass das Future nicht bereit ist, wenn es `Poll::Pending`
 zurückgibt. Umgekehrt weiß die Laufzeitumgebung, dass das Future _bereit_ ist
-und bevorzugt es, wenn `poll` den Wert `Poll::Ready(Some(message))` oder
+und setzt die Ausführung fort, wenn `poll` den Wert `Poll::Ready(Some(message))` oder
 `Poll::Ready(None)` zurückgibt.
 
 Die genauen Details, wie eine Laufzeitumgebung das macht, gehen über den Rahmen
