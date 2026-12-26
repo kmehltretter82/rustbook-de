@@ -782,9 +782,9 @@ match x {
 Abgleichsbedingung</span>
 
 Die Abgleichsbedingung besagt, dass der Zweig nur dann passt, wenn der Wert von
-`x` gleich `4`, `5` oder `6` ist _und_ wenn `y` `wahr` ist. Wenn dieser Code
+`x` gleich `4`, `5` oder `6` ist _und_ wenn `y` `true` ist. Wenn dieser Code
 ausgeführt wird, passt das Muster des ersten Zweigs, weil `x` gleich `4` ist,
-allerdings ist die Abgleichsbedingung `if y` falsch, sodass der erste Zweig
+allerdings ist die Abgleichsbedingung `if y` gleich `false`, sodass der erste Zweig
 nicht ausgewählt wird. Der Code geht weiter zum zweiten Zweig, der passt, und
 dieses Programm gibt `nein` aus. Der Grund dafür ist, dass die `if`-Bedingung
 für das gesamte Muster `4 | 5 | 6` gilt, nicht nur für den letzten Wert `6`.
@@ -823,7 +823,7 @@ let msg = Message::Hello { id: 5 };
 
 match msg {
     Message::Hello { id: id @ 3..=7 } => {
-        println!("id im Bereich gefunden: {id}"),
+        println!("id im Bereich gefunden: {id}")
     }
     Message::Hello { id: 10..=12 } => {
         println!("id in einem anderen Bereich gefunden")

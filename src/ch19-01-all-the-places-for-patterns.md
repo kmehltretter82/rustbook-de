@@ -97,7 +97,7 @@ Compilerfehler. Listing 19-2 zeigt beispielsweise einen Versuch, ein Tupel
 mit drei Elementen in zwei Variablen zu destrukturieren, was nicht
 funktioniert.
 
-```rust
+```rust,does_not_compile
 let (x, y) = (1, 2, 3);
 ```
 
