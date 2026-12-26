@@ -170,7 +170,7 @@ zu erhalten, müssen Fehlersuchinfos (debug symbols) aktiviert sein.
 Fehlersuchinfos sind standardmäßig aktiviert, wenn du `cargo build` oder
 `cargo run` ohne Flag `--release` verwendest, wie wir es hier haben.
 
-In der Ausgabe in Listing 9-2 zeigt Zeile 17 der Aufrufhistorie auf die Zeile in
+In der Ausgabe in Listing 9-2 zeigt Eintrag 6 der Aufrufhistorie auf die Zeile in
 unserem Projekt, die das Problem verursacht: Zeile 4 in _src/main.rs_. Wenn wir
 nicht wollen, dass unser Programm abbricht, sollten wir bei der ersten Zeile,
 die auf eine von uns geschriebene Datei verweist, mit der Untersuchung beginnen.
