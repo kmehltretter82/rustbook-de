@@ -426,8 +426,8 @@ Rust wendet die automatische Umwandlung bei Typen und Trait-Implementierungen in
 folgenden drei Fällen an:
 
 1. Von `&T` zu `&U`, wenn `T: Deref<Target=U>`
-2. Von `&mutT` zu `&mutU`, wenn `T: DerefMut<Target=U>`
-3. Von `&mutT` zu `&U`, wenn `T: Deref<Target=U>`
+2. Von `&mut T` zu `&mut U`, wenn `T: DerefMut<Target=U>`
+3. Von `&mut T` zu `&U`, wenn `T: Deref<Target=U>`
 
 Die ersten beiden Fälle sind identisch, mit der Ausnahme, dass der zweite die
 Veränderbarkeit implementiert. Der erste Fall besagt, dass wenn man einen `&T`

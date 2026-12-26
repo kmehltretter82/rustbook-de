@@ -519,8 +519,8 @@ Speicherleck bekommen!
 
 Wenn wir nach dem Ende des Gültigkeitsbereichs versuchen, auf das Eltern-Element
 von `leaf` zuzugreifen, erhalten wir erneut `None`. Am Ende des Programms hat
-der `Rc<Node>` in `branch` einen `strong_count` von 1 und einen `weak_count` von
-0, da die Variable `branch` jetzt wieder die einzige Referenz auf `Rc<Node>`
+der `Rc<Node>` in `leaf` einen `strong_count` von 1 und einen `weak_count` von
+0, da die Variable `leaf` jetzt wieder die einzige Referenz auf `Rc<Node>`
 ist.
 
 Die gesamte Logik, die die Zähler und das Aufräumen des Wertes verwaltet, ist in
