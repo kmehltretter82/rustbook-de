@@ -590,8 +590,8 @@ generiert!
 
 Funktions-ähnliche Makros definieren Makros, die wie Funktionsaufrufe aussehen.
 Ähnlich wie `macro_rules!`-Makros sind sie flexibler als Funktionen; sie können
-zum Beispiel eine unbekannte Anzahl von Argumenten aufnehmen. Makros können
-jedoch nur mit der `match`-ähnlichen Syntax definiert werden, die wir im
+zum Beispiel eine unbekannte Anzahl von Argumenten aufnehmen. `macro_rules!`-Makros
+können jedoch nur mit der `match`-ähnlichen Syntax definiert werden, die wir im
 Abschnitt [„Deklarative Makros für allgemeine Metaprogrammierung“][decl]
 besprochen haben. Funktions-ähnliche Makros nehmen einen
 `TokenStream`-Parameter und ihre Definition manipuliert diesen `TokenStream`

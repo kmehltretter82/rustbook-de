@@ -99,7 +99,7 @@ haben. Mit anderen Worten, wenn ein Trait einen generischen Parameter hat, kann
 es für einen Typ mehrfach implementiert werden, wobei die konkreten Typen der
 generischen Typparameter jedes Mal geändert werden können. Wenn wir die Methode
 `next` auf `Counter` verwenden, müssten wir Typ-Annotationen bereitstellen, um
-anzugeben, welche Implementierung des `Iterators` wir verwenden wollen.
+anzugeben, welche Implementierung von `Iterator` wir verwenden wollen.
 
 Bei assoziierten Typen brauchen wir Typen nicht zu annotieren, weil wir ein
 Trait auf einem Typ nicht mehrfach implementieren können. In Listing 20-13 mit
