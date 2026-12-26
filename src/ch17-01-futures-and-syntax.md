@@ -471,7 +471,7 @@ Futures zuerst fertig wurde.
 Jedes Future kann legitimerweise „gewinnen“, also macht es keinen Sinn, ein
 `Result` zurückzugeben. Stattdessen gibt `trpl::select` einen Typ zurück, den
 wir noch nicht gesehen haben: `trpl::Either`. Der Typ `Either` ist einem
-`Result` insofern ähnlich, als dass er zwei Fälle hat. Im Gegensatz zu `Result`
+`Result` insofern ähnlich, als er zwei Fälle hat. Im Gegensatz zu `Result`
 unterscheidet `Either` jedoch nicht zwischen Erfolg und Misserfolg.
 Stattdessen werden `Left` und `Right` verwendet, um „das eine oder das andere“
 anzuzeigen.

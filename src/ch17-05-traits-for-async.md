@@ -36,7 +36,7 @@ zurückgibt. Dies ist analog zum Typ `Item` des Traits `Iterator`. Zweitens hat
 `self`-Parameter und eine veränderbare Referenz auf einen `Context`-Typ
 entgegennimmt und `Poll<Self::Output>` zurückgibt. Wir werden gleich ein wenig
 mehr über `Pin` und `Context` sprechen. Für den Moment wollen wir uns auf das
-konzentrieren, was die Methode zurückgibt: Den Typ `Poll`:
+konzentrieren, was die Methode zurückgibt: den Typ `Poll`:
 
 ```rust,ignore
 pub enum Poll<T> {
@@ -582,7 +582,7 @@ weitere Nachrichten gibt, genau wie ein Iterator.
 Etwas, das dieser Definition sehr ähnlich ist, wird wahrscheinlich Teil der
 Standardbibliothek von Rust werden. In der Zwischenzeit ist es Teil des
 Werkzeugkoffers der meisten Laufzeitumgebungen, sodass du dich darauf verlassen
-kannst, und alles, was wir als nächstes behandeln, allgemein gilt!
+kannst, und alles, was wir als Nächstes behandeln, allgemein gilt!
 
 Im Beispiel, das wir im Abschnitt [„Streams: Sequenz von Futures“][streams]
 gesehen haben, haben wir allerdings nicht `poll_next` _oder_ `Stream` benutzt,

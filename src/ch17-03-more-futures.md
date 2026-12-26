@@ -409,7 +409,7 @@ ist, gibt `select` `Right` mit der Ausgabe des Timers `()` zurück.
 
 Wenn `future_to_try` erfolgreich war und wir `Left(output)` erhalten, geben wir
 `Ok(output)` zurück. Wenn stattdessen der Sleep-Timer abgelaufen ist und wir
-`Right(())` erhalten, ignorieren wir der Wert `()` mit `_` und geben stattdessen
+`Right(())` erhalten, ignorieren wir den Wert `()` mit `_` und geben stattdessen
 `Err(max_time)` zurück.
 
 Damit haben wir ein funktionierendes `timeout`, das aus zwei anderen

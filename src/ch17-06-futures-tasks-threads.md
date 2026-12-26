@@ -128,7 +128,7 @@ die du benötigst, um sicheren, schnellen und nebenläufigen Code zu schreiben
 &ndash; sei es für einen durchsatzstarken Webserver oder ein eingebettetes
 Betriebssystem.
 
-Als nächstes werden wir über idiomatische Wege sprechen, Probleme zu
+Als Nächstes werden wir über idiomatische Wege sprechen, Probleme zu
 modellieren und Lösungen zu strukturieren, wenn deine Rust-Programme größer
 werden. Außerdem werden wir erörtern, wie die Idiome von Rust mit denen
 verwandt sind, die du vielleicht aus der objektorientierten Programmierung
