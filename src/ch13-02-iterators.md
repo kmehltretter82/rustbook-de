@@ -127,7 +127,7 @@ den Kulissen geschah, als die Schleife das Eigentum (ownership) an `v1_iter`
 Merke auch, dass die Werte, die wir von den Aufrufen von `next` erhalten,
 unveränderbare Referenzen (immutable references) auf die Werte im Vektor sind.
 Die Methode `iter` erzeugt einen Iterator über unveränderbare Referenzen. Wenn
-wir einen Iterator erzeugen möchten der das Eigentum an `v1` übernimmt und
+wir einen Iterator erzeugen möchten, der das Eigentum an `v1` übernimmt und
 angeeignete Werte (owned values) zurückgibt, können wir die Methode `into_iter`
 anstelle von `iter` benutzen, und wenn wir über veränderbare Referenzen
 iterieren möchten, können wir `iter_mut` statt `iter` aufrufen.

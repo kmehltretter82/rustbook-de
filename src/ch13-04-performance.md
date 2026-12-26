@@ -1,7 +1,7 @@
 ## Performanz von Schleifen vs. Iteratoren
 
 Um festzustellen, ob man besser Schleifen oder Iteratoren verwendet, solltest
-du wissen, welche Implementierung schneller ist: Die Version der Funktion
+du wissen, welche Implementierung schneller ist: die Version der Funktion
 `search` mit einer expliziten `for`-Schleife oder die Version mit Iteratoren.
 
 Wir haben einen Benchmark durchgeführt, der den gesamten Inhalt von _The
@@ -31,7 +31,7 @@ Iteratoren sind eine von Rusts _Zero-Cost Abstraktionen_, damit ist gemeint,
 dass die Verwendung keinen zusätzlichen Laufzeitaufwand verursacht. Dies
 entspricht der Definition von Zero-Overhead, die Bjarne Stroustrup, der
 ursprüngliche Entwickler und Implementierer von C++, in seiner
-ETAPS-Keynote-Präsentation „Foundations of C++” aus dem Jahr 2012 gegeben hat:
+ETAPS-Keynote-Präsentation „Foundations of C++“ aus dem Jahr 2012 gegeben hat:
 
 > Im Allgemeinen folgen C++-Implementierungen dem Zero-Overhead-Prinzip: Was
 > du nicht verwendest, bezahlst du nicht. Und darüber hinaus: Was du verwendest,

@@ -8,10 +8,10 @@ uns herausfinden, wie Iteratoren unsere Implementierung der Funktion
 ### Ein `clone` durch Verwendung eines Iterators entfernen
 
 In Listing 12-6 haben wir Programmcode hinzugefügt, der einen Slice von
-`String`-Werten nimmt, und erzeugten eine `Config`-Struktur indem wir den Slice
+`String`-Werten nimmt, und erzeugten eine `Config`-Struktur, indem wir den Slice
 indexierten und die Werte klonten und der `Config`-Struktur das Eigentum an
 diesen Werten gaben. In Listing 13-17 haben wir die Implementierung der Funktion
-`Config::build` so reproduziert wie sie in Listing 12-23 aussah.
+`Config::build` so reproduziert, wie sie in Listing 12-23 aussah.
 
 <span class="filename">Dateiname: src/main.rs</span>
 
@@ -93,7 +93,7 @@ Feldern `query` und `file_path` von `Config` klonen, damit die `Config`-Instanz
 ihre Werte besitzen kann.
 
 Mithilfe unserer neuen Kenntnisse über Iteratoren können wir die Funktion
-`build` so ändern, dass sie das Eigentum am Iterator als Argument übernimmt
+`build` so ändern, dass sie das Eigentum am Iterator als Argument übernimmt,
 anstatt sich einen Slice auszuleihen. Wir werden die `Iterator`-Funktionalität
 benutzen und nicht mehr den Programmcode, der die Länge des Slices überprüft und
 an bestimmte Stellen indiziert. Dadurch wird deutlich, was die Funktion
