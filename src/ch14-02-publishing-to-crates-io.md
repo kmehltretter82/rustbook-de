@@ -567,7 +567,7 @@ zukünftige generierte _Cargo.lock_-Dateien nicht die herausgezogene Version
 verwenden.
 
 Um eine Version einer Crate herauszuziehen, rufe `cargo yank` auf und
-spezifiziere welche Version du herausziehen möchtest. Wenn wir zum Beispiel eine
+spezifiziere, welche Version du herausziehen möchtest. Wenn wir zum Beispiel eine
 Crate mit dem Namen `guessing_game` in Version 1.0.1 veröffentlicht haben und
 sie herausziehen wollen, würden wir im Projektverzeichnis für `guessing_game`
 Folgendes ausführen:

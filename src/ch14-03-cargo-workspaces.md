@@ -41,7 +41,7 @@ Wert von `resolver` auf `"3"` setzen:
 resolver = "3"
 ```
 
-Als nächstes erstellen wir die binäre Crate `adder`, indem wir `cargo new` im
+Als Nächstes erstellen wir die binäre Crate `adder`, indem wir `cargo new` im
 Verzeichnis _add_ ausführen:
 
 ```console
@@ -148,7 +148,7 @@ add_one = { path = "../add_one" }
 Cargo geht nicht davon aus, dass Crates in einem Arbeitsbereich voneinander
 abhängen, daher müssen wir die Abhängigkeit explizit angeben.
 
-Als nächstes verwenden wir die Funktion `add_one` (aus der Crate `add_one`) in
+Als Nächstes verwenden wir die Funktion `add_one` (aus der Crate `add_one`) in
 der Crate `adder`. Öffne die Datei _adder/src/main.rs_ und ändere die Funktion
 `main`, um die Funktion `add_one` aufzurufen, siehe Listing 14-7.
 
