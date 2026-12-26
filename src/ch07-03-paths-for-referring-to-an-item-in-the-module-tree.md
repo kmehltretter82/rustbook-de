@@ -265,10 +265,10 @@ Pfade an.
 
 Auf dem absoluten Pfad beginnen wir mit `crate`, der Wurzel des Modulbaums
 unserer Crate. Dann wird das Modul `front_of_house` in der Crate-Wurzel
-definiert. Das Modul `front_of_house` ist privat. Da die Funktion
-`eat_at_restaurant` im gleichen Modul wie `front_of_house` definiert ist
-(d.h. `eat_at_restaurant` und `front_of_house` sind Geschwister), können wir
-von `eat_at_restaurant` aus auf `front_of_house` zugreifen. Als nächstes wird
+definiert. Das Modul `front_of_house` ist privat. Weil die
+Funktion `eat_at_restaurant` im gleichen Modul wie `front_of_house` definiert
+ist (d.h. `eat_at_restaurant` und `front_of_house` sind Geschwister), können wir
+auf `front_of_house` von `eat_at_restaurant` aus zugreifen. Als nächstes wird
 das Modul `hosting` mit `pub` gekennzeichnet. Wir können auf das übergeordnete
 Modul von `hosting` zugreifen, also können wir auf `hosting` zugreifen.
 Schließlich wird die Funktion `add_to_waitlist` mit `pub` markiert und wir
