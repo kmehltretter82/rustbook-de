@@ -101,8 +101,8 @@ an bestimmte Stellen indiziert. Dadurch wird deutlich, was die Funktion
 
 Sobald `Config::build` das Eigentum am Iterator hat und keine
 Indexierungsoperationen mehr verwendet, die ausleihen, können wir die
-`String`-Werte vom `Iterator` in `Config` verschieben anstatt `clone` aufzurufen
-und eine neue Zuweisung vorzunehmen.
+`String`-Werte vom `Iterator` in `Config` verschieben, anstatt `clone`
+aufzurufen und neuen Speicher zu reservieren.
 
 #### Direktes Verwenden des zurückgegebenen Iterators
 
