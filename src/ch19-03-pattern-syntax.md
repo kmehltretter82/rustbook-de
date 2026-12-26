@@ -256,7 +256,7 @@ können.
 
 In ähnlicher Weise passt der zweite Zweig zu jedem Punkt auf der y-Achse, indem
 er angibt, dass der Wert des `x`-Feldes 0 ist, und eine Variable `y` für den
-Wert des `y` -Feldes erzeugt. Der dritte Zweig spezifiziert keine Literale,
+Wert des `y`-Feldes erzeugt. Der dritte Zweig spezifiziert keine Literale,
 sodass er zu jedem anderen `Point` passt und Variablen für die Felder `x` und
 `y` erzeugt.
 
@@ -558,7 +558,7 @@ Unterstrich beginnt, bindet immer noch den Wert, der das Eigentum am Wert
 übernehmen könnte</span>
 
 Wir werden einen Fehler erhalten, weil der Wert `s` immer noch in `_s`
-verschoben wird, was uns daran hindert, `s` wieder zu verwenden. Das Verwenden
+verschoben wird, was uns daran hindert, `s` wiederzuverwenden. Das Verwenden
 des Unterstrichs an sich bindet jedoch niemals einen Wert. Listing 19-22 wird
 ohne Fehler kompilieren, weil `s` nicht in `_` verschoben wird.
 
@@ -811,7 +811,7 @@ hätte `ja` ausgegeben.
 Mit dem _at_-Operator `@` können wir eine Variable erstellen, die einen Wert
 enthält, der zu einem Muster passt. Listing 19-29 zeigt ein Beispiel, bei dem
 wir testen wollen, dass ein `Message::Hello`-Feld `id` innerhalb des Bereichs
-`3..=7` liegt. Wir binden den Wert an die Variable `id`, damit wir ihn in im
+`3..=7` liegt. Wir binden den Wert an die Variable `id`, damit wir ihn im
 Code des Zweigs verwenden können.
 
 ```rust
@@ -867,7 +867,7 @@ Destrukturieren von Werten in kleinere Teile und das Zuweisen dieser Teile an
 Variablen. Wir können einfache oder komplexe Muster erstellen, die unseren
 Bedürfnissen entsprechen.
 
-Als nächstes werden wir uns im vorletzten Kapitel des Buches mit einigen
+Als Nächstes werden wir uns im vorletzten Kapitel des Buches mit einigen
 fortgeschrittenen Aspekten einer Vielzahl von Rusts Funktionalitäten befassen.
 
 [extra-conditionals]: #abgleichsbedingungen-hinzufügen
