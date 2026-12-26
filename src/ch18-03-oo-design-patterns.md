@@ -89,7 +89,7 @@ eingefügt. Ein ausgezeichneter Modultest dafür wäre die Zusicherung, dass ein
 Entwurf eines Blog-Beitrags einen leeren String aus der Methode `content`
 zurückgibt, aber wir werden für dieses Beispiel keine Tests schreiben.
 
-Als nächstes wollen wir einen Antrag auf Überprüfung des Beitrags ermöglichen
+Als Nächstes wollen wir einen Antrag auf Überprüfung des Beitrags ermöglichen
 und wir wollen, dass `content` einen leeren String zurückgibt, solange wir auf
 die Überprüfung warten. Wenn der Beitrag die Genehmigung erhält, soll er
 veröffentlicht werden, d.h. der Text des Beitrags wird zurückgegeben, wenn
@@ -269,7 +269,7 @@ bis hin zum ersten `assert_eq!` wie beabsichtigt.
 
 #### Antrag auf Überprüfung, der den Zustand des Beitrags ändert
 
-Als nächstes müssen wir eine Funktionalität hinzufügen, um eine Überprüfung
+Als Nächstes müssen wir eine Funktionalität hinzufügen, um eine Überprüfung
 eines Beitrags zu beantragen, die seinen Zustand von `Draft` in `PendingReview`
 ändern soll. Listing 18-15 zeigt diesen Code.
 
@@ -1031,7 +1031,7 @@ Funktionalitäten wie die Eigentümerschaft, die objektorientierte Sprachen nich
 haben. Ein objektorientiertes Muster wird nicht immer der beste Weg sein, um die
 Stärken von Rust zu nutzen, aber es ist eine verfügbare Option.
 
-Als nächstes werden wir uns mit Mustern befassen, die eine weitere
+Als Nächstes werden wir uns mit Mustern befassen, die eine weitere
 Funktionalität von Rust sind und viel Flexibilität ermöglichen. Wir haben sie
 uns im Laufe des Buches kurz angeschaut, haben aber noch nicht ihre volle
 Leistungsfähigkeit gesehen. Los geht's!

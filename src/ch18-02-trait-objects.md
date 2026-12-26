@@ -86,7 +86,7 @@ pub trait Draw {
 <span class="caption">Listing 18-3: Definition des Traits `Draw`</span>
 
 Diese Syntax sollte uns aus unseren Diskussionen über die Definition von Traits
-in Kapitel 10 bekannt vorkommen. Als nächstes kommt eine neue Syntax: Listing
+in Kapitel 10 bekannt vorkommen. Als Nächstes kommt eine neue Syntax: Listing
 18-4 definiert eine Struktur namens `Screen`, die einen Vektor namens
 `components` enthält. Dieser Vektor ist vom Typ `Box<dyn Draw>`, der ein
 Trait-Objekt ist; er ist ein Stellvertreter für jeden Typ innerhalb einer `Box`,
@@ -173,7 +173,7 @@ Trait Bounds</span>
 Dies schränkt uns auf eine `Screen`-Instanz ein, die eine Liste von Komponenten
 hat, die alle vom Typ `Button` oder alle vom Typ `TextField` sind. Wenn du immer
 nur homogene Kollektionen haben wirst, ist das Verwenden von generischen Typen
-und Trait Bounds vorzuziehen, da die Definitionen zur Kompilierszeit
+und Trait Bounds vorzuziehen, da die Definitionen zur Kompilierzeit
 monomorphisiert werden, um die konkreten Typen zu verwenden.
 
 Andererseits kann bei der Methode mit Trait-Objekten eine `Screen`-Instanz einen
