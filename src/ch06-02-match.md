@@ -53,7 +53,7 @@ hier kann ein beliebiger Typ zurückgegeben werden. Der Typ von `coin` ist in
 diesem Beispiel die Aufzählung `Coin`, die wir in der ersten Zeile definiert
 haben.
 
-Als Nächstes kommen die `match`-Zweige. Ein Zweig hat zwei Teile: Ein Muster
+Als Nächstes kommen die `match`-Zweige. Ein Zweig hat zwei Teile: ein Muster
 und etwas Code. Der erste Zweig hat als Muster den Wert `Coin::Penny`, dann den
 Operator `=>`, der das Muster und den auszuführenden Code trennt. Der Code ist
 in diesem Fall nur der Wert `1`. Jeder Zweig wird durch ein Komma vom nächsten
@@ -137,8 +137,8 @@ enum Coin {
 
 Stellen wir uns vor, dass ein Freund versucht, 25-Cent-Münzen aller 50
 Staaten zu sammeln. Während wir unser Kleingeld nach Münzsorten sortieren,
-geben wir auch den Namen des Staates der 25-Cent-Münze aus, sodass es unser
-Freund in seine Sammlung aufnehmen kann, falls er es nicht hat. Im
+geben wir auch den Namen des Staates der 25-Cent-Münze aus, sodass unser
+Freund sie in seine Sammlung aufnehmen kann, falls er sie noch nicht hat. Im
 `match`-Ausdruck für diesen Code fügen wir zum Muster der Variante
 `Coin::Quarter` eine Variable `state` hinzu. Wenn der Zweig für `Coin::Quarter`
 passt, wird die Variable `state` an den Wert der Eigenschaft der 25-Cent-Münze
@@ -345,7 +345,7 @@ unmöglich.
 Mit Aufzählungen können wir auch spezielle Aktionen für ausgewählte Werte
 durchführen und für alle anderen Werte eine Standardaktion. Stell dir vor, wir
 implementieren ein Spiel, bei dem ein Spieler bei einem Würfelwurf von 3 einen
-schicken Hut bekommt anstatt sich zu bewegen. Wenn du eine 7 würfelst, verliert
+schicken Hut bekommt, anstatt sich zu bewegen. Wenn du eine 7 würfelst, verliert
 dein Spieler einen schicken Hut. Bei allen anderen Werten zieht der Spieler die
 entsprechende Anzahl an Feldern auf dem Spielfeld. Hier ist ein `match`, das
 diese Logik implementiert, wobei das Ergebnis des Würfelwurfs anstelle eines
@@ -385,12 +385,12 @@ Rust hat auch ein Muster, das wir verwenden können, wenn wir einen Auffangzweig
 wollen, aber den Wert im Auffangmuster _nicht_ verwenden wollen: `_` ist ein
 spezielles Muster, das zu jedem Wert passt und nicht an diesen Wert bindet.
 Dies sagt Rust, dass wir den Wert nicht verwenden werden, damit Rust uns nicht
-vor einer unbenutzten Variable warnt.
+vor einer unbenutzten Variablen warnt.
 
 Ändern wir die Spielregeln: Wenn du jetzt etwas anderes als eine 3 oder eine 7
 würfelst, musst du erneut würfeln. Wir brauchen den Auffangwert nicht mehr zu
 verwenden, also können wir unseren Code so ändern, dass wir `_` anstelle der
-Variable namens `other` verwenden:
+Variablen namens `other` verwenden:
 
 ```rust
 let dice_roll = 9;

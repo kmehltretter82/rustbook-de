@@ -143,7 +143,7 @@ let loopback = IpAddr {
 <span class="caption">Listing 6-1: Speichern des Wertes und der
 `IpAddrKind`-Variante einer IP-Adresse mittels `struct`</span>
 
-Hier haben wir eine Struktur `IpAddr` definiert, die zwei Felder hat:  Ein Feld
+Hier haben wir eine Struktur `IpAddr` definiert, die zwei Felder hat: ein Feld
 `kind` vom Typ `IpAddrKind` (die zuvor definierte Aufzählung) und ein Feld
 `address` vom Typ `String`. Wir haben zwei Instanzen dieser Struktur erzeugt.
 Die erste ist `home` und hat die Variante `IpAddrKind::V4` und die zugehörige
@@ -174,7 +174,7 @@ zusätzliche Struktur erforderlich ist. Hier ist es auch einfacher, ein weiteres
 Detail der Funktionsweise von Aufzählungen zu betrachten: Der Name jeder
 Aufzählungs-Variante, die wir definieren, wird auch zu einer Funktion, die eine
 Instanz der Aufzählung konstruiert. Das heißt, `IpAddr::V4()` ist ein
-Funktionsaufruf der ein `String`-Argument entgegennimmt und eine Instanz des
+Funktionsaufruf, der ein `String`-Argument entgegennimmt und eine Instanz des
 Typs `IpAddr` zurückgibt. Diese Konstruktorfunktion wird automatisch definiert
 als Ergebnis der Definition der Aufzählung.
 
