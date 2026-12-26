@@ -205,7 +205,7 @@ von `add` spezifiziert. Warum kompiliert also Listing 8-18?
 Der Grund, warum wir `&s2` im Aufruf von `add` verwenden können, ist, dass der
 Compiler das Argument `&String` in einen `&str` umwandeln (coerce) kann. Wenn
 wir die Methode `add` aufrufen, benutzt Rust eine automatische Umwandlung (deref
-coercion), die hier `&s2` in `&s2[...]` umwandelt. Auf die automatische
+coercion), die hier `&s2` in `&s2[..]` umwandelt. Auf die automatische
 Umwandlung werden wir in Kapitel 15 tiefer eingehen. Da `add` nicht das Eigentum
 am Parameter `s` übernimmt, ist `s2` auch nach dieser Operation immer noch ein
 gültiger `String`.
