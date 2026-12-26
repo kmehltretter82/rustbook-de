@@ -310,7 +310,7 @@ Strings und Hashtabellen, die für diese Übungen hilfreich sind!
 
 Wir steigen in komplexere Programme ein, in denen Operationen fehlschlagen
 können, daher ist es ein perfekter Zeitpunkt, auf die Fehlerbehandlung
-einzugehen. Das werden wir als nächstes tun!
+einzugehen. Das werden wir als Nächstes tun!
 
 [access]: #zugreifen-auf-werte-in-einer-hashtabelle
 [crates]: https://crates.io/
