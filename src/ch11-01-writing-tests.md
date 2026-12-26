@@ -677,7 +677,7 @@ Gleichheitszusicherung `expected` und `actual` genannt werden und deren
 Reihenfolge wichtig ist. In Rust werden sie jedoch `left` und `right` genannt
 und die Reihenfolge, in der wir den erwarteten Wert und den vom Code
 produzierten Wert angeben, spielt keine Rolle. Wir könnten die Zusicherung in
-diesem Test als `assert_eq!(add_two(2), result)` schreiben, was zur selben
+diesem Test als `assert_eq!(4, result)` schreiben, was zur selben
 Fehlermeldung ``assertion `left == right` failed`` führen würde.
 
 Das Makro `assert_ne!` prüft, ob die beiden Werte, die wir ihm übergeben,
