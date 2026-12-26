@@ -574,7 +574,7 @@ geben wir den Wert zurück, der von der Verwendung der Methode `content` für de
 Wert `state` zurückgegeben wird.
 
 Wir rufen die Methode `as_ref` auf `Option` auf, weil wir eine Referenz auf den
-Wert innerhalb `Option` wollen und nicht das Eigentum am Wert. Weil `State` eine
+Wert innerhalb `Option` wollen und nicht das Eigentum am Wert. Weil `state` eine
 `Option<Box<dyn State>>` ist, wird beim Aufruf von `as_ref` eine
 `Option<&Box<dyn State>>` zurückgegeben. Würden wir nicht `as_ref` aufrufen,
 bekämen wir einen Fehler, weil wir `state` nicht aus dem ausgeliehenen `&self`
@@ -1004,7 +1004,7 @@ unveröffentlichten Beitrags, entdeckt werden, bevor sie in die Produktion
 gelangen.
 
 Versuche es mit den Aufgaben, die wir zu Beginn dieses Abschnitts über die Crate
-`blog` nach Listing 18-20 erwähnt haben, um zu sehen, was du über das Design
+`blog` nach Listing 18-21 erwähnt haben, um zu sehen, was du über das Design
 dieser Version des Codes denkst. Beachte, dass einige der Aufgaben
 möglicherweise bereits in diesem Entwurf abgeschlossen sind.
 

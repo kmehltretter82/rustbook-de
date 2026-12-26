@@ -330,7 +330,7 @@ Konzept des _Duck-Typing_ in dynamisch typisierten Sprachen: Wenn es wie eine
 Ente läuft und wie eine Ente quakt, dann muss es eine Ente sein! Bei der
 Implementierung von `run` auf `Screen` in Listing 18-5 braucht `run` nicht zu
 wissen, was der konkrete Typ jeder Komponente ist. Es weiß nicht, ob eine
-Komponente eine Instanz eines `Buttons` oder einer `SelectBox` ist, es ruft nur
+Komponente eine Instanz von `Button` oder `SelectBox` ist, es ruft nur
 die Methode `draw` auf der Komponente auf. Durch die Spezifikation von `Box<dyn
 Draw>` als Typ der Werte im Vektor `components` haben wir `Screen` so definiert,
 dass wir Werte benötigen, auf denen wir die Methode `draw` aufrufen können.
@@ -385,7 +385,7 @@ error: could not compile `gui` (bin "gui") due to 1 previous error
 Dieser Fehler lässt uns wissen, dass wir entweder etwas an `Screen` übergeben,
 das wir nicht übergeben wollten und einen anderen Typ übergeben sollten, oder
 wir sollten `Draw` auf `String` implementieren, sodass `Screen` in der Lage
-ist, `Draw` darauf aufzurufen.
+ist, `draw` darauf aufzurufen.
 
 ### Dynamischen Aufruf durchführen
 
