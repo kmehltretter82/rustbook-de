@@ -348,13 +348,11 @@ Die Ausgabe zeigt, dass `cargo test` nur die Tests der Crate `add_one`, aber
 nicht der Crate `adder` ausgeführt hat.
 
 Wenn du die Crates im Arbeitsbereich unter [crates.io][crates] veröffentlichst,
-muss jede Crate im Arbeitsbereich separat veröffentlicht werden. Der Befehl
-`cargo publish` hat keine Option `--all` oder `-p`, daher musst du in das
-Verzeichnis jeder Crate wechseln und `cargo publish` für jede Crate im
-Arbeitsbereich ausführen, um die Crates zu veröffentlichen.
+kannst du wie bei `cargo test` mit der Option `-p` und dem Namen des Pakets
+gezielt ein Paket für `cargo publish` auswählen.
 
 Als zusätzliche Übung, füge ähnlich der Crate `add_one` diesem Arbeitsbereich
-eine Crate `add-two` hinzu!
+eine Crate `add_two` hinzu!
 
 Wenn dein Projekt wächst, solltest du einen Arbeitsbereich verwenden: Es
 ermöglicht dir, mit kleineren, leichter zu verstehenden Komponenten zu arbeiten
