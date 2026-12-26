@@ -854,7 +854,7 @@ Fällen gleich: Wir geben den Fehler aus und beenden.
 
 ### Code in eine Bibliotheks-Crate aufteilen
 
-Unser `minigrep`-Projekt sieht soweit gut aus! Jetzt teilen wir die Datei
+Unser `minigrep`-Projekt sieht so weit gut aus! Jetzt teilen wir die Datei
 _src/main.rs_ auf und fügen etwas Code in die Datei _src/lib.rs_ ein. Auf
 diese Weise können wir den Code testen und haben eine Datei _src/main.rs_ mit
 weniger Verantwortlichkeiten.

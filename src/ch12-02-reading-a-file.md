@@ -65,7 +65,7 @@ der Datei enthält.
 
 Nach dieser Anweisung haben wir wieder eine temporäre `println!`-Anweisung
 hinzugefügt, die den Wert von `contents` ausgibt, nachdem die Datei eingelesen
-wurde, sodass wir überprüfen können, ob das Programm soweit funktioniert.
+wurde, sodass wir überprüfen können, ob das Programm so weit funktioniert.
 
 Lassen wir diesen Code mit einem beliebigen String als erstes
 Kommandozeilenargument laufen (weil wir den Suchteil noch nicht implementiert

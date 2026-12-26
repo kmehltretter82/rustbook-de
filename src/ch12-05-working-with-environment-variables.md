@@ -190,7 +190,7 @@ wir verwenden könnten, also müssen wir einen neuen `String` zuweisen, der
 übergeben, müssen wir ein `&`-Zeichen angeben, weil die Signatur von `contains`
 so definiert ist, dass sie einen String Slice nimmt.
 
-Als nächstes fügen wir einen Aufruf von `to_lowercase` für jede `line` ein,
+Als Nächstes fügen wir einen Aufruf von `to_lowercase` für jede `line` ein,
 um alle Zeichen kleinzuschreiben. Da wir nun `line` und `query` in
 Kleinbuchstaben umgewandelt haben, werden wir passende Zeilen finden, egal wie
 die Groß-/Kleinschreibung der Abfrage ist.

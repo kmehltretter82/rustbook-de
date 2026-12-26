@@ -217,7 +217,7 @@ benutzt haben, um Code für jedes Element in einer Kollektion auszuführen.
 
 #### Durchsuchen aller Zeilen nach dem Abfragetext
 
-Als nächstes prüfen wir, ob die aktuelle Zeile unseren Abfrage-String enthält.
+Als Nächstes prüfen wir, ob die aktuelle Zeile unseren Abfrage-String enthält.
 Glücklicherweise haben Strings eine hilfreiche Methode namens `contains`, die
 dies für uns erledigt! Füge einen Aufruf der Methode `contains` in der Funktion
 `search` hinzu, wie in Listing 12-18 gezeigt. Beachte, dass dies noch nicht

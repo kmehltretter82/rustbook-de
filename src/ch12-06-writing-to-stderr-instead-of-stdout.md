@@ -2,7 +2,7 @@
 
 Im Moment schreiben wir unsere gesamte Ausgabe mit dem Makro `println!` auf das
 Terminal. In den meisten Terminals gibt es zwei Arten von Ausgaben:
-Die _Standardausgabe_ (`stdout`) für allgemeine Informationen und die
+die _Standardausgabe_ (`stdout`) für allgemeine Informationen und die
 _Standardfehlerausgabe_ (`stderr`) für Fehlermeldungen. Diese Unterscheidung
 ermöglicht es dem Benutzer, die erfolgreiche Ausgabe eines Programms in eine
 Datei zu leiten, aber dennoch Fehlermeldungen auf dem Bildschirm auszugeben.
