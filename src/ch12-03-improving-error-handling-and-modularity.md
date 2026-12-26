@@ -949,7 +949,8 @@ fn run(config: Config) -> Result<(), Box<dyn Error>> {
 <span class="caption">Listing 12-14: Verwenden der Bibliotheks-Crate
 `minigrep` in _src/main.rs_</span>
 
-Wir fügen eine Zeile `use minigrep::search` hinzu, um den Typ `Config` aus der
+Wir fügen eine Zeile `use minigrep::search` hinzu, um die Funktion `search` aus
+der
 Bibliotheks-Crate in den Gültigkeitsbereich der binären Crate zu bringen. Dann
 rufen wir in der Funktion `run` anstatt den Inhalt der Datei auszugeben die
 Funktion `search` auf und übergeben den Wert `config.query` und `contents` als

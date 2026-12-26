@@ -60,8 +60,8 @@ der Standardbibliothek einzubringen: Wir brauchen `std::fs`, um Dateien zu
 verwenden.
 
 In `main` nimmt die neue Anweisung `fs::read_to_string` den `file_path`, öffnet
-diese Datei und gibt einen Wert von Typ `Result<String>` zurück, der den Inhalt
-der Datei enthält.
+diese Datei und gibt einen Wert vom Typ `std::io::Result<String>` zurück,
+der im Erfolgsfall den Inhalt der Datei enthält.
 
 Nach dieser Anweisung haben wir wieder eine temporäre `println!`-Anweisung
 hinzugefügt, die den Wert von `contents` ausgibt, nachdem die Datei eingelesen

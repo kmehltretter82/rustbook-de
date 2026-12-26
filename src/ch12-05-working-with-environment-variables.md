@@ -174,7 +174,7 @@ Zuerst wandeln wir den String `query` in Kleinbuchstaben um und speichern ihn in
 einer neuen Variablen mit dem gleichen Namen, die die ursprüngliche Variable
 `query` verschattet. Der Aufruf von `to_lowercase` beim Abfragetext ist
 notwendig, sodass wir unabhängig davon, ob die Abfrage des Benutzers `"rust"`,
-`"RUST"`, `"RUST"` oder `"rUsT"` ist, die Abfrage so behandeln, als ob sie
+`"RUST"`, `"Rust"` oder `"rUsT"` ist, die Abfrage so behandeln, als ob sie
 `"rust"` wäre, und die Groß-/Kleinschreibung nicht beachten. Obwohl
 `to_lowercase` mit einfachem Unicode umgehen kann, wird es nicht 100 Prozent
 genau sein. Wenn wir eine echte Anwendung schreiben würden, würden wir hier
