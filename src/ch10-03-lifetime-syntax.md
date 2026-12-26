@@ -711,7 +711,7 @@ weil weniger Symbole erforderlich sind.
 
 Tun wir so, als wären wir der Compiler. Wir werden diese Regeln anwenden, um
 herauszufinden, wie lang die Lebensdauer der Referenzen in der Signatur der
-Funktion `first_word` in Listing 10-26 ist. Die Signatur beginnt ohne
+Funktion `first_word` in Listing 10-25 ist. Die Signatur beginnt ohne
 Lebensdauern:
 
 ```rust,ignore
@@ -926,8 +926,8 @@ String Slices zurückgibt. Aber jetzt hat sie einen zusätzlichen Parameter name
 `ann` vom generischen Typ `T`, der jeder beliebige Typ sein kann, der das Trait
 `Display` implementiert, wie in der `where`-Klausel spezifiziert ist. Dieser
 zusätzliche Parameter wird unter Verwendung von `{ann}` ausgegeben, weshalb die
-Trait Bound `Display` erforderlich ist. Da die Lebensdauer ein generischer Typ
-ist, stehen die Deklarationen des Lebensdauer-Parameters `'a` und des
+Trait Bound `Display` erforderlich ist. Da auch Lebensdauern generische
+Parameter sein können, stehen die Deklarationen des Lebensdauer-Parameters `'a` und des
 generischen Typ-Parameters `T` in der gleichen Liste innerhalb spitzer Klammern
 hinter dem Funktionsnamen.
 
